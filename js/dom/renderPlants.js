@@ -27,7 +27,7 @@ export function renderPlants(list) {
         </div>
 
         <div class="flex gap-2">
-          <button id="edit" class="flex-1 border py-2 rounded-lg text-sm">Modifier</button>
+          <button data-id="${p.id}" class="edit-btn flex-1 border py-2 rounded-lg text-sm">Modifier</button>
           <button  class="flex-1 bg-red-100 text-red-700 py-2 rounded-lg text-sm">Supprimer</button>
         </div>
       </article>
