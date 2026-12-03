@@ -1,5 +1,7 @@
 import { renderKpis } from "./renderKpis.js";
 import { renderPlants } from "./renderPlants.js";
+import { savePlants } from "../utils/storage.js";
+
 
 export function setupModal(list) {
     const modal = document.querySelector(".modal-edit");
@@ -85,6 +87,7 @@ export function setupModal(list) {
                 plantToEdit.image = image;
             }
         }
+        savePlants(list);
 
         form.reset();
         modal.classList.add('hidden');
