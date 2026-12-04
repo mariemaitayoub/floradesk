@@ -50,9 +50,16 @@ async function loadWeather(city) {
 }
 
 export function setupWeather() {
-    const citySelect = document.getElementById("city-select");
-    citySelect.addEventListener("change", () => {
-        loadWeather(citySelect.value);
+    const weatherForm = document.getElementById("weather-form");
+    const cityInput = document.getElementById("city-input");
+
+    weatherForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const city = cityInput.value.trim();
+        if (city !== "") {
+            loadWeather(city);
+        }
     });
-    loadWeather(citySelect.value);
+
+    loadWeather(cityInput.value.trim() || "Safi");
 }

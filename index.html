@@ -74,17 +74,17 @@
             </section>
             <section
                 class="bg-[#D6E1D5] rounded-2xl p-6 min-h-[180px] flex flex-wrap justify-between items-center gap-4">
-                <select id="city-select" class="bg-white p-2 rounded-lg border text-sm">
-                    <option value="Safi">Safi</option>
-                    <option value="Marrakech">Marrakech</option>
-                    <option value="Casablanca">Casablanca</option>
-                    <option value="Rabat">Rabat</option>
-                    <option value="Agadir">Agadir</option>
-                </select>
+                <form id="weather-form" class="flex gap-2">
+                    <input id="city-input" type="text" value="Safi" placeholder="Ville (ex: Agadir, Meknès...)"
+                        class="bg-white px-3 py-2 rounded-lg border text-sm">
+                    <button type="submit" class="bg-[#234231] text-white px-3 py-2 rounded-lg text-sm">
+                        Chercher
+                    </button>
+                </form>
                 <div class="flex gap-6 items-center">
                     <p id="weather-temp" class="text-3xl font-bold">°C temp</p>
                     <div class="text-sm">
-                        <p>Vent : <span id="weather-wind weather-form"> ventttttttttt </span></p>
+                        <p>Vent : <span id="weather-wind"></span></p>
                         <p>Pluie : <span id="weather-rain">pluieeeeeeeeeeeeeeeeeee</span></p>
 
                     </div>
